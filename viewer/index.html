@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPH Mobile · Portal Dokumentasi UX Research</title>
+  <link rel="stylesheet" href="/viewer/styles.css" />
+  <!-- Mermaid CDN (opsional: jika offline, blok diagram tetap tampil sebagai kode sumber) -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menuToggleBtn" class="btn icon-btn menu-toggle" title="Buka menu">☰</button>
+      <div class="brand">
+        <span class="brand-badge">SPH</span>
+        <span>UX Research Docs</span>
+      </div>
+      <div id="breadcrumb" class="breadcrumb">Memuat...</div>
+    </div>
+    <div class="topbar-actions">
+      <button id="toggleRawBtn" class="btn" title="Lihat sumber Markdown">Raw MD</button>
+      <button id="printBtn" class="btn" title="Cetak atau simpan ke PDF">Cetak / PDF</button>
+      <button id="themeBtn" class="btn" title="Ganti tema terang/gelap">Mode Gelap</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-search">
+        <div class="search-input-wrap">
+          <input
+            id="searchInput"
+            class="search-input"
+            type="text"
+            placeholder="Cari file atau isi dokumen..."
+            autocomplete="off"
+          />
+          <button id="searchClearBtn" class="search-clear" title="Hapus pencarian">✕</button>
+        </div>
+      </div>
+      <nav id="sidebarNav" class="sidebar-nav">
+        <div style="padding: 12px; font-size: 13px; color: var(--text-subtle);">Memuat daftar file...</div>
+      </nav>
+    </aside>
+
+    <main class="main-wrap">
+      <article id="docCard" class="doc-card">
+        <div id="docMetaBar" class="doc-meta-bar">
+          <span id="docPathPill" class="doc-path-pill">-</span>
+          <span id="docSizeInfo">-</span>
+        </div>
+        <div id="docContent" class="markdown-body">
+          <p>Memuat dokumen...</p>
+        </div>
+      </article>
+    </main>
+
+    <aside id="tocPanel" class="toc-panel">
+      <div class="toc-title">Daftar Isi</div>
+      <ul id="tocList" class="toc-list"></ul>
+    </aside>
+  </div>
+
+  <!-- Image Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <div class="lightbox-header">
+        <strong id="lightboxTitle">Screenshot</strong>
+        <div style="display:flex; gap:6px;">
+          <button id="lbPrevBtn" class="btn">← Sebelumnya</button>
+          <button id="lbNextBtn" class="btn">Berikutnya →</button>
+          <button id="lbCloseBtn" class="btn">Tutup ✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <div class="lightbox-footer">
+        <span id="lightboxPath">-</span>
+        <a id="lightboxDownload" href="#" target="_blank" rel="noopener">Buka gambar asli ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/viewer/app.js"></script>
+</body>
+</html>

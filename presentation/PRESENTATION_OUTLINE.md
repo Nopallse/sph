@@ -1,0 +1,20 @@
+# Outline presentasi stakeholder
+
+**Tujuan rapat.** Memilih bagian pengalaman EKA yang sesuai untuk SPH, menetapkan pemilik keputusan layanan, dan menyepakati bukti tambahan sebelum desain Android dan iOS. Mulai dengan peta navigasi, lalu ikuti satu contoh janji hingga titik keputusan yang dapat ditunjukkan.
+
+| Slide | Judul dan pesan yang disampaikan | Visual atau bahan rapat |
+| --- | --- | --- |
+| 1 | Tujuan dan cakupan. Pengalaman pasien EKA menjadi acuan awal untuk SPH. Hasil sesi yang diharapkan adalah daftar keputusan layanan dan penanggung jawab. | [Ringkasan eksekutif](EXECUTIVE_SUMMARY.md) |
+| 2 | Cara membaca bukti. Ada 34 JPG, tanpa rekaman dan dokumen operasional SPH. OBSERVED berarti terlihat, INFERRED berarti hubungan yang ditafsirkan, NEEDS VALIDATION berarti memerlukan konfirmasi. High/Medium/Low menunjukkan tingkat keyakinan. | [Inventaris dan metodologi](../analysis/SCREEN_INVENTORY.md) |
+| 3 | Isi aplikasi. Sepuluh kelompok analisis dan lima tab navigasi terlihat dalam inventaris. Bedakan tab berisi bukti layar, seperti Rekam Medis, dengan akses yang hanya terlihat labelnya, seperti Hana AI. | [Navigasi utama](../analysis/diagrams/diagram/ia-01-navigasi.md) · [Beranda](../analysis/diagrams/diagram/ia-02-beranda.md) · [Rekam Medis dan Akun](../analysis/diagrams/diagram/ia-03-rekam-medis-akun.md) |
+| 4 | Sebelum janji dibuat. Dari Beranda terlihat akses masuk dan pencarian. Pemilihan pasien juga tersedia dari daftar janji. Nama dokter, spesialisasi dan jadwal membantu pencarian. | [Akses akun](../analysis/diagrams/flowchart/detail/j01-akses.md) · [Pencarian dokter](../analysis/diagrams/flowchart/detail/j02-pencarian-dokter.md) · [Pemilih pasien](../analysis/diagrams/flowchart/detail/j03-pasien.md) |
+| 5 | Dua langkah membuat janji. Tunjukkan pilihan lokasi/tanggal/jam lalu tinjau pasien dan penjamin. Panel konfirmasi dan bukti berhasil tersedia. 013–014 dan 016 adalah percobaan berbeda menurut pemberi referensi. | [Flow Utama](../analysis/diagrams/flowchart/FLOW_UTAMA.md) · [Flowchart pemesanan](../analysis/diagrams/flowchart/detail/j04-pemesanan.md) |
+| 6 | Setelah janji pribadi tercatat. Kartu Akan Datang, keputusan hadir, petunjuk Admission dan pembatalan memiliki contoh UI. Tampilkan pilihan Kembali/Batalkan dan hasil untuk janji yang sama. | [Kelola janji](../analysis/diagrams/flowchart/detail/j05-kelola-janji.md) · [Urutan interaksi pasien–aplikasi](../analysis/diagrams/sequence/seq-01-pembatalan.md) |
+| 7 | Persiapan kunjungan asuransi. Identitas pasien/penanggung jawab dan verifikasi berkas memerlukan keputusan operasional berbeda. Bukti berhenti pada unggahan berhasil dan pernyataan yang belum disetujui. | [Data pasien](../analysis/diagrams/flowchart/detail/j06-identitas.md) · [Dokumen asuransi](../analysis/diagrams/flowchart/detail/j07-asuransi.md) |
+| 8 | Sesudah kunjungan. Menu Rekam Medis berisi empat kategori. Contoh untuk Riwayat Kunjungan memperlihatkan keadaan kosong. Minta contoh berisi data yang sudah disamarkan. | [Riwayat kunjungan](../analysis/diagrams/flowchart/detail/j08-riwayat.md) |
+| 9 | Adaptasi SPH. Bahas konten rumah sakit, pemilihan pasien, jadwal, penjamin, kedatangan dan akses hasil. Bedakan bukti EKA dari usulan padanan SPH pada setiap baris. | [Matriks adaptasi](../analysis/EKA_TO_SPH_MAPPING.md) · [Implikasi produk dan UX](../analysis/PRODUCT_UX_IMPLICATIONS.md) |
+| 10 | Keputusan dan tindak lanjut. Tetapkan narasumber untuk jadwal, pendaftaran, penjaminan dan IT. Minta satu rekaman utuh per jenis penjamin, bukti iOS dan contoh hasil/gagal. Perbarui pemetaan setelah SOP dan bukti diterima. | [Pertanyaan validasi](OPEN_QUESTIONS.md) · [Indeks diagram](DIAGRAM_INDEX.md) |
+
+## Catatan untuk penyaji
+
+Gunakan diagram ketika membahas profil dan dokumen pasien agar data pribadi pada JPG tidak ikut tampil. Garis putus-putus menyatakan hubungan yang ditafsirkan atau perlu diperiksa sesuai legenda. Keberhasilan pembatalan dan unggahan adalah pesan yang benar-benar tampil. Sumber data dan integrasi di balik pesan masih memerlukan konfirmasi tim SPH. [Analisis layar](../analysis/SCREEN_ANALYSIS.md).
